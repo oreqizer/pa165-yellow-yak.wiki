@@ -6,8 +6,8 @@ The goal of the system is to manage teams of users participating to eSports comp
 
 ### Class diagram
 
-![Class diagram for entities in our project](https://github.com/oreqizer/pa165-yellow-yak/blob/master/ClassDiagram.png)
+![Class diagram for entities in our project](https://github.com/oreqizer/pa165-yellow-yak/blob/master/wiki/ClassDiagram.png)
 
 ### Use case diagram
 
-![Use case diagram](https://github.com/oreqizer/pa165-yellow-yak/blob/master/UseCaseDiagram.PNG)
+![Use case diagram](https://github.com/oreqizer/pa165-yellow-yak/blob/master/wiki/UseCaseDiagram.PNG)
